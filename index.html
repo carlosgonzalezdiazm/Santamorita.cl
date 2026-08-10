@@ -36,35 +36,36 @@
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="%231a2744"/><polygon points="50,8 55,38 80,20 62,45 92,50 62,55 80,80 55,62 50,92 45,62 20,80 38,55 8,50 38,45 20,20 45,38" fill="none" stroke="white" stroke-width="3.5" stroke-linejoin="round"/><circle cx="50" cy="50" r="4.5" fill="white"/></svg>'/>
 
-  <!-- SEO Meta Tags -->
+  <!-- SEO Meta Tags Corregidos -->
   <meta name="description" content="Santa Morita, empresa importadora chilena especializada en sacos de polipropileno de 25 kg para papa. Stock disponible, calidad garantizada y despacho a todo Chile. Solicita tu cotización."/>
   <meta name="keywords" content="sacos polipropileno Chile, sacos papa 25 kg, sacos PP Chile, empaques agrícolas Chile, sacos vacíos papa, importación sacos Chile, Santa Morita, sacos rafia Chile"/>
   <meta name="author" content="Santa Morita"/>
-  <meta name="robots" content="index, follow"/>
-  <link rel="canonical" href="https://www.santamorita.cl/"/>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>
+  <link rel="canonical" href="https://santamorita.cl/"/>
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://santamorita.cl/sitemap.xml"/>
 
-  <!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
+  <!-- Open Graph Corregido -->
   <meta property="og:type" content="website"/>
-  <meta property="og:url" content="https://www.santamorita.cl/"/>
+  <meta property="og:url" content="https://santamorita.cl/"/>
   <meta property="og:title" content="Santa Morita | Sacos de Polipropileno 25 kg — Chile"/>
   <meta property="og:description" content="Importadora chilena especializada en sacos de polipropileno 25 kg para papa. Stock disponible, despacho a todo Chile. ¡Cotiza ahora!"/>
-  <meta property="og:image" content="https://www.santamorita.cl/img/saco-completo.jpg"/>
+  <meta property="og:image" content="https://santamorita.cl/img/saco-completo.jpg"/>
   <meta property="og:locale" content="es_CL"/>
   <meta property="og:site_name" content="Santa Morita"/>
 
-  <!-- Twitter Card -->
+  <!-- Twitter Card Corregido -->
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="Santa Morita | Sacos PP 25 kg — Chile"/>
   <meta name="twitter:description" content="Importadora chilena de sacos de polipropileno 25 kg para papa. Stock disponible, despacho a todo Chile."/>
-  <meta name="twitter:image" content="https://www.santamorita.cl/img/saco-completo.jpg"/>
+  <meta name="twitter:image" content="https://santamorita.cl/img/saco-completo.jpg"/>
 
-  <!-- Schema.org (Google Rich Results) -->
+  <!-- Schema.org Corregido -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Santa Morita",
-    "url": "https://www.santamorita.cl",
+    "url": "https://santamorita.cl",
     "description": "Empresa importadora chilena especializada en sacos de polipropileno de 25 kg para papa.",
     "address": {
       "@type": "PostalAddress",
@@ -481,7 +482,7 @@
       </div>
       <div class="prod-body">
         <div class="prod-name">Saco de Polipropileno 25 kg</div>
-        <div class="prod-desc">Saco tejido de polipropileno (PP) especialmente diseñado para el almacenamiento y transporte de papa. Resistente a la humedad, liviano y con costuras reforzadas para máxima durabilidad. Importado directamente para garantizar la mejor calidad al mejor precio del mercado chileno.</div>
+        <div class="prod-desc">Saco tejido de polipropileno (PP) especialmente diseñado para el almacenamiento y transporte de papa. Resistente a la humedad, liviano y con costuras reinforced para máxima durabilidad. Importado directamente para garantizar la mejor calidad al mejor precio del mercado chileno.</div>
         <div class="prod-specs">
           <span class="prod-spec">25 kg</span>
           <span class="prod-spec">42 × 76 cm</span>
@@ -667,7 +668,7 @@
             <textarea name="mensaje" placeholder="Cuéntanos detalles sobre el producto que necesitas, cantidades, requerimientos especiales."></textarea>
           </div>
 
-          <!-- Honeypot anti-spam: los humanos no ven este campo; si llega con valor, es un bot -->
+          <!-- Honeypot anti-spam -->
           <div class="cp-honeypot" aria-hidden="true">
             <label for="cp-web">Sitio web</label>
             <input type="text" id="cp-web" name="sitio_web" tabindex="-1" autocomplete="off"/>
@@ -856,8 +857,6 @@
   const form = document.getElementById('formCotizacion');
   const status = document.getElementById('formStatus');
 
-  // Solo precios públicos. El costo y la ganancia se calculan en Make.com (servidor),
-  // nunca en el navegador, para no exponer información interna del negocio.
   const PRECIO_NORMAL = 175;
   const PRECIO_MAYOR = 165;
   const CANTIDAD_MAYOR = 10000;
@@ -929,7 +928,6 @@
 
       const data = Object.fromEntries(new FormData(form).entries());
 
-      // Honeypot: si el campo oculto viene con valor, es un bot. No enviamos nada.
       if (data.sitio_web) {
         form.reset();
         showStatus('✅ ¡Gracias! Recibimos tu solicitud.', '#0a7a32');
@@ -937,7 +935,6 @@
       }
       delete data.sitio_web;
 
-      // Validar cantidad ANTES de deshabilitar el botón (evita que quede pegado en "Enviando…")
       const cantidad = limpiarNumero(data.cantidad);
 
       if (cantidad < 1000) {
@@ -968,7 +965,7 @@
 
       data.nombre = data.nombre || '';
       data.rubro = data.rubro || '';
-      data.empresa = data.rubro; // compatibilidad con Make/Sheets antiguos
+      data.empresa = data.rubro;
       data.telefono = data.telefono || '';
       data.email = data.email || '';
       data.producto = data.producto || '';
