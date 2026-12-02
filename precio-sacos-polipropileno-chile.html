@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CL">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
@@ -7,7 +7,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-:root{--bg:#f0f7f4;--bg2:#e4f0eb;--white:#fff;--ink:#1a2e28;--ink-2:#2e4a40;--ink-3:#4a6b5e;--ink-4:#7a9b8e;--green:#2e7d5e;--green-lt:#e2f4ec;--border:#c0d8cc;--r:10px}
+:root{--bg:#f0f7f4;--bg2:#e4f0eb;--white:#fff;--ink:#1a2e28;--ink-2:#2e4a40;--ink-3:#4a6b5e;--ink-4:#5a786c;--green:#1f6b4e;--green-lt:#e2f4ec;--border:#c0d8cc;--r:10px}
 html{scroll-behavior:smooth}
 body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
 nav{background:#1a2744;padding:.9rem 5%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;border-bottom:3px solid var(--green)}
@@ -15,7 +15,7 @@ nav{background:#1a2744;padding:.9rem 5%;display:flex;align-items:center;justify-
 .n-logo-mark{width:32px;height:32px;flex-shrink:0;background:linear-gradient(135deg,#2e7d5e,#1a5c43);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;color:#fff}
 .n-logo-text{font-family:'Lora',serif;font-size:1.05rem;font-weight:700;color:#fff}
 .n-links{display:flex;align-items:center;gap:.3rem}
-.n-links a{color:rgba(255,255,255,.55);text-decoration:none;font-size:.82rem;font-weight:500;padding:.4rem .7rem;border-radius:6px;transition:color .2s}
+.n-links a{color:rgba(255,255,255,.75);text-decoration:none;font-size:.82rem;font-weight:500;padding:.4rem .7rem;border-radius:6px;transition:color .2s}
 .n-links a:hover{color:#fff;background:rgba(255,255,255,.08)}
 .n-cta{background:var(--green)!important;color:#fff!important;border-radius:7px}
 .hero-strip{background:#1a2744;padding:3.5rem 5% 3.5rem;position:relative;overflow:hidden}
@@ -25,7 +25,7 @@ nav{background:#1a2744;padding:.9rem 5%;display:flex;align-items:center;justify-
 .hs-dot{width:6px;height:6px;background:#4ade80;border-radius:50%;animation:pu 2s infinite}
 @keyframes pu{0%,100%{opacity:1}50%{opacity:.4}}
 h1{font-family:'Lora',serif;font-size:clamp(1.85rem,4vw,2.8rem);font-weight:700;color:#fff;line-height:1.15;margin-bottom:.8rem}
-.hs-meta{display:flex;gap:1.2rem;flex-wrap:wrap;font-size:.78rem;color:rgba(255,255,255,.4)}
+.hs-meta{display:flex;gap:1.2rem;flex-wrap:wrap;font-size:.78rem;color:rgba(255,255,255,.65)}
 .page{max-width:860px;margin:0 auto;padding:2.8rem 1.5rem 5rem}
 .bc{font-size:.76rem;color:var(--ink-4);margin-bottom:2rem}
 .bc a{color:var(--ink-4);text-decoration:none}
@@ -33,7 +33,7 @@ h1{font-family:'Lora',serif;font-size:clamp(1.85rem,4vw,2.8rem);font-weight:700;
 h2{font-family:'Lora',serif;font-size:1.5rem;font-weight:700;color:var(--ink);margin:2.5rem 0 .85rem;line-height:1.2}
 h3{font-family:'Lora',serif;font-size:1.1rem;font-weight:600;color:var(--ink);margin:1.8rem 0 .5rem}
 p{margin-bottom:1.1rem;color:var(--ink-3);font-size:.96rem}
-ul,ol{margin:.7rem 0 1.2rem 1.5rem}
+ul{margin:.7rem 0 1.2rem 1.5rem}
 li{margin-bottom:.42rem;color:var(--ink-3);font-size:.96rem}
 strong{color:var(--ink);font-weight:600}
 .hl{background:var(--white);border-left:4px solid var(--green);border-radius:0 var(--r) var(--r) 0;padding:1.3rem 1.5rem;margin:1.7rem 0;box-shadow:0 2px 10px rgba(46,125,94,.07)}
@@ -47,12 +47,12 @@ strong{color:var(--ink);font-weight:600}
 .cta-box{background:#1a2744;border-radius:14px;padding:2.4rem;text-align:center;margin:2.8rem 0;position:relative;overflow:hidden}
 .cta-box::before{content:'';position:absolute;width:280px;height:280px;background:rgba(46,125,94,.15);border-radius:50%;top:-70px;right:-50px;filter:blur(55px)}
 .cta-box h3{font-family:'Lora',serif;font-size:1.45rem;color:#fff;margin-bottom:.5rem;position:relative;z-index:1}
-.cta-box p{color:rgba(255,255,255,.5);margin-bottom:1.5rem;position:relative;z-index:1}
+.cta-box p{color:rgba(255,255,255,.7);margin-bottom:1.5rem;position:relative;z-index:1}
 .cta-btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;position:relative;z-index:1}
 .cta-btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--green);color:#fff;padding:.85rem 1.8rem;border-radius:9px;text-decoration:none;font-weight:700;font-size:.88rem;transition:all .2s}
 .cta-btn:hover{background:#1a5c43;transform:translateY(-2px)}
-.cta-btn-wa{display:inline-flex;align-items:center;gap:.5rem;background:#25d366;color:#fff;padding:.85rem 1.8rem;border-radius:9px;text-decoration:none;font-weight:700;font-size:.88rem;transition:all .2s}
-.cta-btn-wa:hover{background:#1ebe5c;transform:translateY(-2px)}
+.cta-btn-wa{display:inline-flex;align-items:center;gap:.5rem;background:#128c45;color:#fff;padding:.85rem 1.8rem;border-radius:9px;text-decoration:none;font-weight:700;font-size:.88rem;transition:all .2s}
+.cta-btn-wa:hover{background:#0e6f36;transform:translateY(-2px)}
 .eml{color:var(--green);font-weight:600;text-decoration:none;border-bottom:1.5px dashed var(--green);transition:all .2s;display:inline-flex;align-items:center;gap:.25rem}
 .eml:hover{color:#1a5c43;border-bottom-style:solid}
 .eml::after{content:'\2197';font-size:.72rem;opacity:.7}
@@ -72,26 +72,23 @@ strong{color:var(--ink);font-weight:600}
 .ph-value{font-family:'Lora',serif;font-size:2.2rem;font-weight:700;color:var(--ink);line-height:1}
 .ph-card.feat .ph-value{color:var(--green)}
 .ph-note{font-size:.73rem;color:var(--ink-4);margin-top:.25rem}
-.uses-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin:1.5rem 0}
-.use-card{background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:1.3rem;border-top:3px solid var(--green)}
-.use-icon{font-size:1.5rem;margin-bottom:.55rem}
-.use-title{font-family:'Lora',serif;font-weight:700;color:var(--ink);margin-bottom:.35rem;font-size:.9rem}
-.use-desc{font-size:.82rem;color:var(--ink-3);line-height:1.5}
 footer{background:#1a2744;padding:1.8rem 5%;display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;border-top:1px solid rgba(255,255,255,.07)}
-.f-brand{font-family:'Lora',serif;font-size:.88rem;color:rgba(255,255,255,.4)}
-.f-copy{font-size:.72rem;color:rgba(255,255,255,.2)}
+.f-brand{font-family:'Lora',serif;font-size:.88rem;color:rgba(255,255,255,.75);display:flex;align-items:center;gap:.5rem}
+.f-brand-mark{width:28px;height:28px;flex-shrink:0;background:rgba(255,255,255,.1);border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:700;color:#fff}
+.f-copy{font-size:.72rem;color:rgba(255,255,255,.55)}
 .f-links{display:flex;gap:1.2rem}
-.f-links a{font-size:.72rem;color:rgba(255,255,255,.3);text-decoration:none;transition:color .2s}
-.f-links a:hover{color:rgba(255,255,255,.7)}
+.f-links a{font-size:.72rem;color:rgba(255,255,255,.65);text-decoration:none;transition:color .2s}
+.f-links a:hover{color:#fff}
 @media(max-width:600px){.price-hero{grid-template-columns:1fr}.cta-btns{flex-direction:column;align-items:center}.n-links .hide-mob{display:none}}
 </style>
 <title>Precio Sacos Polipropileno Chile 2026 — Comparativa y Cotización | Santa Morita</title>
-<meta name="description" content="Precio actualizado sacos PP 25 kg Chile 2026. Desde $175 c/u IVA incluido. Comparativa por canal, calculadora de presupuesto. Importación directa Santa Morita."/>
+<meta name="description" content="Precio actualizado sacos PP 25 kg Chile 2026. Desde $140 c/u IVA incluido (sobre 10.000 uds.) y $150 c/u (bajo 10.000 uds.). Comparativa por canal y ejemplos de presupuesto."/>
 <meta name="keywords" content="precio sacos polipropileno Chile 2026, precio sacos PP Chile, cuanto cuestan sacos papa Chile, sacos polipropileno baratos Chile"/>
-<link rel="canonical" href="https://www.santamorita.cl/precio-sacos-polipropileno-chile.html"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cuánto cuestan los sacos de polipropileno en Chile?","acceptedAnswer":{"@type":"Answer","text":"El precio de los sacos PP 25 kg en Chile varía entre $165 y $175 c/u con IVA incluido en Santa Morita, dependiendo del volumen. Pedidos retail pueden llegar a $280–$320 c/u sin IVA."}}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "name": "Saco de Polipropileno 25 kg para Papa", "image": "https://www.santamorita.cl/img/saco-completo.jpg", "description": "Precio actualizado sacos PP 25 kg Chile 2026. Desde $175 c/u IVA incluido. Comparativa por canal, calculadora de presupuesto. Importación directa Santa Morita.", "brand": {"@type": "Brand", "name": "Santa Morita"}, "offers": {"@type": "AggregateOffer", "priceCurrency": "CLP", "lowPrice": "165", "highPrice": "175", "offerCount": "2", "priceValidUntil": "2026-12-31", "availability": "https://schema.org/InStock","shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"CL"},"doesNotShip":false,"deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":1,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":1,"maxValue":3,"unitCode":"DAY"}}},"hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","applicableCountry":"CL","returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":7,"returnMethod":"https://schema.org/ReturnByMail","returnFees":"https://schema.org/ReturnShippingFees"}, "url": "https://www.santamorita.cl/precio-sacos-polipropileno-chile.html", "seller": {"@type": "Organization", "name": "Santa Morita"}}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.santamorita.cl/"}, {"@type": "ListItem", "position": 2, "name": "Precio sacos polipropileno Chile 2026", "item": "https://www.santamorita.cl/precio-sacos-polipropileno-chile.html"}]}</script>
+<meta name="robots" content="index, follow"/>
+<link rel="canonical" href="https://santamorita.cl/precio-sacos-polipropileno-chile.html"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cuánto cuestan los sacos de polipropileno en Chile?","acceptedAnswer":{"@type":"Answer","text":"El precio de los sacos PP 25 kg en Santa Morita es de $150 c/u bajo 10.000 unidades y $140 c/u sobre 10.000 unidades, con IVA incluido."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Saco de Polipropileno 25 kg para Papa","image":"https://santamorita.cl/img/saco-completo.jpg","description":"Precio actualizado sacos PP 25 kg Chile 2026. $150 c/u bajo 10.000 unidades y $140 c/u sobre 10.000 unidades, con IVA incluido.","brand":{"@type":"Brand","name":"Santa Morita"},"offers":{"@type":"AggregateOffer","priceCurrency":"CLP","lowPrice":"140","highPrice":"150","offerCount":"2","priceValidUntil":"2026-12-31","availability":"https://schema.org/InStock","url":"https://santamorita.cl/precio-sacos-polipropileno-chile.html","seller":{"@type":"Organization","name":"Santa Morita"}}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://santamorita.cl/"},{"@type":"ListItem","position":2,"name":"Precio sacos polipropileno Chile 2026","item":"https://santamorita.cl/precio-sacos-polipropileno-chile.html"}]}</script>
 </head>
 <body>
 <nav>
@@ -116,75 +113,75 @@ footer{background:#1a2744;padding:1.8rem 5%;display:flex;flex-wrap:wrap;gap:.8re
   <p>Encontrar el mejor precio de sacos de polipropileno en Chile requiere entender qué factores afectan el valor final. Aquí actualizamos los precios vigentes para 2026, explicamos por qué varían entre proveedores y cómo asegurarte de pagar un precio justo.</p>
 
   <div class="price-hero">
-    <div class="ph-card feat"><div class="ph-label">1.000 – 9.999 unid.</div><div class="ph-value">$175</div><div class="ph-note">c/u · IVA incluido</div></div>
-    <div class="ph-card"><div class="ph-label">10.000 o más unid.</div><div class="ph-value">$165</div><div class="ph-note">c/u · IVA incluido</div></div>
+    <div class="ph-card feat"><div class="ph-label">Bajo 10.000 unid.</div><div class="ph-value">$150</div><div class="ph-note">c/u · IVA incluido</div></div>
+    <div class="ph-card"><div class="ph-label">Sobre 10.000 unid.</div><div class="ph-value">$140</div><div class="ph-note">c/u · IVA incluido</div></div>
   </div>
 
   <h2>¿Qué Factores Determinan el Precio en Chile?</h2>
   <h3>1. Tipo de proveedor</h3>
   <p>El canal de compra es el factor que más impacta el precio. Existen tres tipos:</p>
   <ul>
-    <li><strong>Importador directo (Santa Morita):</strong> Compra en origen, vende sin intermediarios. El canal más barato.</li>
-    <li><strong>Distribuidor intermediario:</strong> Compra al importador con margen del 20–30%.</li>
-    <li><strong>Retail / ferretería:</strong> Canal más caro, 40–60% sobre precio de importación.</li>
+    <li><strong>Importador directo (Santa Morita):</strong> Compra en origen y vende sin intermediarios. El canal más económico.</li>
+    <li><strong>Distribuidor intermediario:</strong> Compra al importador agregando margen de distribución.</li>
+    <li><strong>Retail / ferretería:</strong> Canal minorista, más costoso por unidad.</li>
   </ul>
 
   <h3>2. Volumen del pedido</h3>
-  <p>A mayor cantidad, menor precio unitario. El descuento por volumen en Santa Morita empieza a los 10.000 unidades ($165 c/u).</p>
+  <p>A mayor cantidad, menor precio unitario. En Santa Morita el valor es de <strong>$150 c/u</strong> bajo 10.000 unidades y baja a <strong>$140 c/u</strong> sobre 10.000 unidades, siempre con IVA incluido.</p>
 
   <h2>Comparación de Precios por Canal — Chile 2026</h2>
   <table class="ptable">
     <thead><tr><th>Canal</th><th>Precio estimado c/u</th><th>IVA</th><th>Recomendado</th></tr></thead>
     <tbody>
-      <tr class="best"><td><strong>Santa Morita (importación directa)</strong></td><td>$175 – $165</td><td>✅ Incluido</td><td>✅ Sí</td></tr>
-      <tr><td>Distribuidor regional</td><td>$200 – $240</td><td>Variable</td><td>⚠️ Depende</td></tr>
+      <tr class="best"><td><strong>Santa Morita (importación directa)</strong></td><td>$150 – $140</td><td>✅ Incluido</td><td>✅ Sí</td></tr>
+      <tr><td>Distribuidor regional</td><td>$190 – $240</td><td>Variable</td><td>⚠️ Depende</td></tr>
       <tr><td>Retail / ferretería</td><td>$250 – $320</td><td>No incluido</td><td>❌ Solo urgencias</td></tr>
-      <tr><td>Marketplace (MercadoLibre)</td><td>$180 – $350</td><td>Variable</td><td>⚠️ Revisar calidad</td></tr>
+      <tr><td>Marketplace</td><td>$180 – $350</td><td>Variable</td><td>⚠️ Revisar calidad</td></tr>
     </tbody>
   </table>
 
   <div class="hl">
-    <strong>Ahorro real al comprar directo</strong>
-    En 5.000 sacos: Santa Morita ($175) vs distribuidor ($220) → ahorro de <strong>$225.000 CLP</strong><br>
-    En 10.000 sacos: Santa Morita ($165) vs distribuidor ($220) → ahorro de <strong>$550.000 CLP</strong>
+    <strong>Ahorro real con los tramos 2026</strong>
+    5.000 sacos a $150 c/u = <strong>$750.000</strong> (IVA inc.)<br>
+    10.000 sacos a $140 c/u = <strong>$1.400.000</strong> (IVA inc.)
   </div>
 
   <h2>Ejemplos de Presupuesto según Cantidad</h2>
   <table class="ptable">
     <thead><tr><th>Cantidad</th><th>Precio c/u</th><th>Total IVA inc.</th></tr></thead>
     <tbody>
-      <tr><td>1.000 sacos</td><td>$175</td><td><strong>$175.000</strong></td></tr>
-      <tr><td>3.000 sacos</td><td>$175</td><td><strong>$525.000</strong></td></tr>
-      <tr><td>5.000 sacos</td><td>$175</td><td><strong>$875.000</strong></td></tr>
-      <tr class="best"><td>10.000 sacos</td><td>$165</td><td><strong>$1.650.000</strong></td></tr>
-      <tr class="best"><td>20.000 sacos</td><td>$165</td><td><strong>$3.300.000</strong></td></tr>
+      <tr><td>1.000 sacos</td><td>$150</td><td><strong>$150.000</strong></td></tr>
+      <tr><td>3.000 sacos</td><td>$150</td><td><strong>$450.000</strong></td></tr>
+      <tr><td>5.000 sacos</td><td>$150</td><td><strong>$750.000</strong></td></tr>
+      <tr class="best"><td>10.000 sacos</td><td>$140</td><td><strong>$1.400.000</strong></td></tr>
+      <tr class="best"><td>20.000 sacos</td><td>$140</td><td><strong>$2.800.000</strong></td></tr>
     </tbody>
   </table>
-  <p style="font-size:.8rem;color:var(--ink-4)">* Precios de referencia. El flete se cotiza por separado según destino.</p>
+  <p style="font-size:.8rem;color:var(--ink-4)">* Precios con IVA incluido. El flete se cotiza por separado según destino.</p>
 
   <h2>¿Por qué el Precio Incluye IVA en Santa Morita?</h2>
-  <p>Muchos proveedores muestran el precio "más IVA" para que parezca más barato. En Santa Morita publicamos el precio final con IVA incluido. El 19% ya está calculado en el precio que cotizamos, y la factura lo desglosa correctamente.</p>
+  <p>En Santa Morita publicamos el precio final con IVA incluido ($150 bajo 10.000 unidades y $140 sobre 10.000 unidades). Al emitir la factura electrónica, el IVA se desglosa correctamente según exige el SII.</p>
 
   <div class="cta-box">
     <h3>Cotiza tu pedido ahora</h3>
     <p>Ingresa la cantidad que necesitas y recibe tu presupuesto personalizado en menos de 4 horas.</p>
     <div class="cta-btns">
       <a href="/#contacto" class="cta-btn">Cotizar gratis</a>
-      <a href="mailto:contacto@santamorita.cl?subject=Cotización sacos PP 25 kg" class="cta-btn-wa">📧 Enviar correo</a>
+      <a href="mailto:contacto@santamorita.cl?subject=Cotización%20sacos%20PP%2025%20kg" class="cta-btn-wa">📧 Enviar correo</a>
     </div>
   </div>
 
   <h2>Artículos relacionados</h2>
   <div class="related">
-    <a href="/sacos-polipropileno-papa-chile.html" class="rel-card"><div class="rel-tag">Papa</div><div class="rel-title">Sacos PP para Papa en Chile — Guía completa 2025</div><div class="rel-arrow">Leer →</div></a>
+    <a href="/sacos-polipropileno-papa-chile.html" class="rel-card"><div class="rel-tag">Papa</div><div class="rel-title">Sacos PP para Papa en Chile — Guía completa 2026</div><div class="rel-arrow">Leer →</div></a>
     <a href="/sacos-polipropileno-usos-chile.html" class="rel-card"><div class="rel-tag">Usos</div><div class="rel-title">8 Usos de Sacos PP: Leña, Granos, Áridos y más</div><div class="rel-arrow">Leer →</div></a>
     <a href="/#contacto" class="rel-card"><div class="rel-tag">Cotización</div><div class="rel-title">Formulario de cotización — Respuesta en 4 horas</div><div class="rel-arrow">Ir →</div></a>
   </div>
 
   <h2>Preguntas Frecuentes</h2>
   <div class="faq-item"><div class="faq-q">¿El precio puede cambiar después de la cotización?</div><div class="faq-a">La cotización tiene validez de 5 días hábiles. Pasado ese plazo, los precios pueden ajustarse según tipo de cambio y disponibilidad de stock.</div></div>
-  <div class="faq-item"><div class="faq-q">¿Hay precios distintos para regiones?</div><div class="faq-a">El precio del saco es el mismo para todo Chile. Lo que varía es el flete, que se calcula según destino y volumen.</div></div>
-  <div class="faq-item"><div class="faq-q">¿Se puede negociar para pedidos muy grandes?</div><div class="faq-a">Para pedidos superiores a 50.000 unidades o contratos anuales, conversamos condiciones especiales. Escríbenos a <a class="eml" href="mailto:contacto@santamorita.cl?subject=Contrato anual sacos">contacto@santamorita.cl</a>.</div></div>
+  <div class="faq-item"><div class="faq-q">¿Hay precios distintos para regiones?</div><div class="faq-a">El precio del saco es el mismo para todo Chile ($150 bajo 10.000 unidades y $140 sobre 10.000 unidades, IVA incluido). Lo que varía es el flete, que se calcula según destino y volumen.</div></div>
+  <div class="faq-item"><div class="faq-q">¿Se puede consultar para pedidos de gran volumen?</div><div class="faq-a">Sí, para pedidos de gran volumen escríbenos a <a class="eml" href="mailto:contacto@santamorita.cl?subject=Cotización%20volumen%20sacos">contacto@santamorita.cl</a>.</div></div>
 </div>
 <footer>
   <div class="f-brand"><span class="f-brand-mark">SM</span> Santa Morita</div>
