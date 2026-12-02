@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /privacidad.html
 
 Sitemap: https://santamorita.cl/sitemap.xml
